@@ -1,0 +1,11 @@
+// Online Java Compiler
+// Use this editor to write, compile and run your Java code online
+
+class Main {
+    public static void main(String[] args) {
+        int idade = 15;
+        System.out.println("enrique aragao");
+        System.out.println("vamos ver o sol");
+        System.out.println(idade);
+    }
+}
